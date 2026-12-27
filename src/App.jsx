@@ -1,12 +1,13 @@
 
 import './App.css'
+import Nav from './components/Nav'
 
 function App() {
 
   return (
-    <>
-      Main Screen
-    </>
+    <div className='app-container'>
+      <Nav/>
+    </div>
   )
 }
 
