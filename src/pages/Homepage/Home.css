@@ -1,0 +1,95 @@
+.home_page_container{
+    margin: 50px 10px 0px;
+    /* background-image: url("../../assets/WheatBackground.png"); */
+}
+
+.intro_section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.intro{
+    max-width: 600px;
+    text-align: left;
+}
+
+.intro p{
+    font-size: 11px;
+}
+
+.intro h2{
+    font-size: 30px;
+}
+
+.featured_item{
+    background-color: #C2A98D;
+    padding: 15px 30px;
+    border-radius: 5%;
+}
+
+.featured_item img{
+    border-radius: 50%;
+    width: 150px;
+}
+
+.featured_img{
+    display: flex;
+    justify-content: center;
+    background-color: #f5e4d6;
+    border-radius: 5%;
+}
+
+.featured_item p{
+    font-size: 11px;
+}
+
+.featured_item button, .sharing_item button{
+    padding: 10px 25px;
+    background-color: #432612;
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.browse_order_enjoy{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.browse_order_enjoy p{
+    font-size: 12px;
+}
+
+.sharing_section{
+    margin: 50px 0;
+}
+
+.sharing_selection{
+    display: flex;
+    justify-content: space-between;
+}
+
+.sharing_item{
+    background-color: #FCF6ED;
+    padding: 15px 30px;
+    border-radius: 5%;
+    width: 250px;
+}
+
+.sharing_item p{
+    font-size: 12px;
+}
+
+.sharing_img{
+    display: flex;
+    justify-content: center;
+    background-color: #f5e4d6;
+    border-radius: 5%;
+}
+
+.sharing_img img{
+    height: 100px;
+}

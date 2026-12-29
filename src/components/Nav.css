@@ -7,6 +7,17 @@ nav{
     margin: 0 10px 10px;
 }
 
+.logo_and_name{
+    display: flex;
+}
+.logo_and_name img{
+    border-radius: 50%;
+    margin-right: 5px;
+    margin-top: 5px;
+    width: 50px;
+    height: 50px;
+}
+
 .nav_buttons{
     display: flex;
 }
@@ -15,7 +26,7 @@ nav{
     color: #432612;
     margin: 0 5px;
 }
-p{
+nav p{
     display: none;
 }
 
@@ -28,7 +39,7 @@ p{
         padding: 20px 0px;
         width: 95%;
     }
-    p{
+    nav p{
         display: block;
         font-size: 12px;
     }
